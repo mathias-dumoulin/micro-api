@@ -1,0 +1,24 @@
+{
+    "name": "micro-api",
+    "version": "1.0.0",
+    "description": "Un framework Node.js personnalisé avec Hono et TypeScript",
+    "main": "dist/main.js",
+    "scripts": {
+        "dev": "tsx watch src/main.ts",
+        "build": "tsc",
+        "start": "node dist/main.js",
+        "clean": "rm -rf dist node_modules package-lock.json"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "@hono/node-server": "^1.18.1",
+        "hono": "^4.8.12"
+    },
+    "devDependencies": {
+        "@types/node": "^24.1.0",
+        "tsx": "^4.20.3",
+        "typescript": "^5.9.2"
+    }
+}
